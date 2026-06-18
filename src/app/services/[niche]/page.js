@@ -143,7 +143,7 @@ export async function generateMetadata({ params }) {
     description: data.subhead,
     keywords: data.keywords,
     alternates: {
-      canonical: `https://cenvora.com/services/${niche}`,
+      canonical: `https://cenvora.app/services/${niche}`,
     }
   };
 }
@@ -162,12 +162,7 @@ export default async function NicheLandingPage({ params }) {
     "@type": data.schemaType,
     "name": `Cenvora Custom ${niche === "car-rental" ? "Car Rental Fleet ERP" : "Clinical EMR"} Solutions`,
     "description": data.subhead,
-    "url": `https://cenvora.com/services/${niche}`,
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "London",
-      "addressCountry": "GB"
-    }
+    "url": `https://cenvora.app/services/${niche}`,
   };
 
   return (
@@ -313,7 +308,7 @@ export default async function NicheLandingPage({ params }) {
         <div className="container">
           <div style={{ borderTop: '1px solid var(--border-subtle)', paddingTop: '2rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
             <p className="footer-copy">
-              &copy; {new Date().getFullYear()} Cenvora Systems Ltd. All rights reserved. Registered in England & Wales. GDPR compliant data controller.
+              &copy; {new Date().getFullYear()} Cenvora. All rights reserved.
             </p>
             <div className="footer-socials">
               <a href="https://twitter.com/cenvora" aria-label="Twitter">

@@ -18,12 +18,12 @@ export const metadata = {
   description: "Enterprise-grade digital systems tailored for UK service businesses. We build custom CRM, ERP, EMR systems, patient portals, fleet booking apps, and websites for dentists, clinics, and car rentals. Compliant with NHS/GDPR standards.",
   keywords: "custom crm dentists uk, emr software clinics london, car rental booking erp, custom app development services uk, business automation software",
   alternates: {
-    canonical: "https://cenvora.com/services",
+    canonical: "https://cenvora.app/services",
   },
   openGraph: {
     title: "Cenvora Services | Custom CRM, ERP, EMR & Customer Web/App Systems",
     description: "Bespoke digital operations systems for UK clinics, dentists, car rentals, and businesses.",
-    url: "https://cenvora.com/services",
+    url: "https://cenvora.app/services",
     siteName: "Cenvora",
     type: "website",
   },

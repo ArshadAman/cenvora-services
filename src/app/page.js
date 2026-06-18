@@ -80,7 +80,7 @@ export default function ServicesLandingPage() {
         setSubmitSuccess(true);
         setWizardStep(4); // Success step
       } else {
-        alert("Something went wrong. Please try again or email us directly at solutions@cenvora.com");
+        alert("Something went wrong. Please try again or email us directly at solutions@cenvora.app");
       }
     } catch (err) {
       console.error(err);
@@ -94,35 +94,10 @@ export default function ServicesLandingPage() {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Cenvora Business Automation Services",
-    "image": "https://cenvora.com/services/og-image.jpg",
-    "description": "Bespoke CRM, ERP, EMR, and custom customer apps/websites built for UK clinics, dentists, car rentals, and service-based SMBs. NHS and GDPR compliant.",
-    "@id": "https://cenvora.com/services#organization",
-    "url": "https://cenvora.com/services",
-    "telephone": "+44 20 7946 0958",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "71-75 Shelton Street",
-      "addressLocality": "London",
-      "postalCode": "WC2H 9JQ",
-      "addressCountry": "GB"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 51.5145,
-      "longitude": -0.1235
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "09:00",
-      "closes": "18:00"
-    },
+    "image": "https://cenvora.app/services/og-image.jpg",
+    "description": "Bespoke CRM, ERP, EMR, and custom customer apps/websites built for clinics, dentists, car rentals, and service-based SMBs. NHS and GDPR compliant.",
+    "@id": "https://cenvora.app/services#organization",
+    "url": "https://cenvora.app/services",
     "sameAs": [
       "https://twitter.com/cenvora",
       "https://linkedin.com/company/cenvora"
@@ -892,7 +867,10 @@ export default function ServicesLandingPage() {
                 Cenvora <span className="logo-dot"></span>
               </a>
               <p>
-                Bespoke systems engineering and automation agency. Build custom CRM, ERP, EMR, and client web apps. 
+                Bespoke systems engineering and automation agency. We build custom CRM, ERP, EMR systems, and custom client web applications.
+              </p>
+              <p style={{ marginTop: '1rem', fontSize: '0.9rem' }}>
+                Contact us: <a href="mailto:solutions@cenvora.app" style={{ color: 'var(--color-cyan)', textDecoration: 'underline' }}>solutions@cenvora.app</a>
               </p>
             </div>
             <div>
@@ -904,30 +882,11 @@ export default function ServicesLandingPage() {
                 <li><button onClick={() => selectNicheAndScroll("Other")}>Custom SMB Systems</button></li>
               </ul>
             </div>
-            <div>
-              <h4 className="footer-title">Company</h4>
-              <ul className="footer-links">
-                <li><a href="https://cenvora.com/about">About Cenvora</a></li>
-                <li><a href="https://cenvora.com/blog">Blog</a></li>
-                <li><a href="https://cenvora.com/careers">Careers</a></li>
-                <li><a href="https://cenvora.com/contact">Contact</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="footer-title">UK Office</h4>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-muted)', lineHeight: '1.5' }}>
-                Cenvora Systems Ltd<br />
-                71-75 Shelton Street<br />
-                Covent Garden, London<br />
-                WC2H 9JQ<br />
-                <span style={{ color: 'var(--color-cyan)', display: 'inline-block', marginTop: '0.5rem' }}>solutions@cenvora.com</span>
-              </p>
-            </div>
           </div>
 
           <div className="footer-bottom">
             <p className="footer-copy">
-              &copy; {new Date().getFullYear()} Cenvora Systems Ltd. All rights reserved. Registered in England & Wales. GDPR compliant data controller.
+              &copy; {new Date().getFullYear()} Cenvora. All rights reserved.
             </p>
             <div className="footer-socials">
               <a href="https://twitter.com/cenvora" aria-label="Twitter">
