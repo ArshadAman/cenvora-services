@@ -54,8 +54,8 @@ export async function POST(request) {
       console.warn("Local storage write bypassed (expected in read-only serverless runtimes):", writeErr.message);
     }
 
-    // 3. Send to Slack if webhook is configured or use fallback webhook
-    const slackUrl = process.env.SLACK_WEBHOOK_URL || "https://hooks.slack.com/services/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";
+    // 3. Send to Slack if webhook is configured
+    const slackUrl = process.env.SLACK_WEBHOOK_URL;
     if (slackUrl) {
       try {
         await fetch(slackUrl, {
