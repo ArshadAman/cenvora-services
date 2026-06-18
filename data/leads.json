@@ -1,0 +1,24 @@
+[
+  {
+    "id": "lead_1781788471206_6u7f73nk1",
+    "timestamp": "2026-06-18T13:14:31.206Z",
+    "businessType": "Dentist",
+    "primaryPainPoint": "admin",
+    "monthlyVolume": "Under 100",
+    "clientName": "Sk Md Arshad Iqbal",
+    "businessName": "DevXplore",
+    "email": "arshadaman202@gmail.com",
+    "phone": "09827053173"
+  },
+  {
+    "id": "lead_1781789098040_i3b9eufnq",
+    "timestamp": "2026-06-18T13:24:58.040Z",
+    "businessType": "Car Rental",
+    "primaryPainPoint": "scheduling",
+    "monthlyVolume": "Under 100",
+    "clientName": "Sk Md Arshad Iqbal",
+    "businessName": "DevXplore",
+    "email": "arshadaman202@gmail.com",
+    "phone": "09827053173"
+  }
+]
