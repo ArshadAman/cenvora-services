@@ -347,7 +347,7 @@ export default function ServicesLandingPage() {
               <p className="bento-card-text">
                 Stop managing bookings on spreadsheets. Our fleet ERP automates booking availability grids, generates digital hire agreements with electronic signature, handles Stripe pre-authorized damage deposit holds, and tracks maintenance cycles.
               </p>
-              <ul className="bento-grid" style={{ gridTemplateColumns: 'repeat(2, 1fr)', gap: '1rem', listStyle: 'none', margin: '1rem 0 0 0', padding: 0 }}>
+              <ul className="bento-features-list">
                 <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.875rem' }}>
                   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor" style={{ width: '16px', height: '16px', color: 'var(--color-cyan)' }}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
@@ -658,7 +658,7 @@ export default function ServicesLandingPage() {
                 <div className="animate-fade-up">
                   <h3 className="wizard-step-title">Who should we send the system blueprint to?</h3>
                   
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1rem' }}>
+                  <div className="responsive-grid-2">
                     <div className="input-group">
                       <label className="input-label">Full Name</label>
                       <input 
@@ -685,7 +685,7 @@ export default function ServicesLandingPage() {
                     </div>
                   </div>
 
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1rem', marginTop: '0.5rem' }}>
+                  <div className="responsive-grid-2" style={{ marginTop: '0.5rem' }}>
                     <div className="input-group">
                       <label className="input-label">Work Email</label>
                       <input 

@@ -888,6 +888,95 @@ a {
   }
 }
 
+/* ==========================================
+   RESPONSIVENESS AND MOBILE IMPROVEMENTS
+   ========================================== */
+
+/* Responsive 2-Column Grid for Forms/Details */
+.responsive-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 600px) {
+  .responsive-grid-2 {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+
+/* Features detailed 2-column grid in niche pages */
+.feature-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .feature-grid-2 {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}
+
+/* Sub-features list within Bento Card */
+.bento-features-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  list-style: none;
+  margin: 1.5rem 0 0 0;
+  padding: 0;
+}
+
+@media (max-width: 500px) {
+  .bento-features-list {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+
+/* Stacking Form Wizard buttons vertically on mobile for easier touch target & space conservation */
+@media (max-width: 600px) {
+  .wizard-footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: center;
+  }
+  .wizard-footer span {
+    grid-row: 3;
+    margin-top: 0.5rem;
+  }
+  .wizard-footer button,
+  .wizard-footer a {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Adjust paddings, heights and margins on mobile for closer fit */
+@media (max-width: 480px) {
+  .hero-content {
+    padding-top: 3.5rem;
+    padding-bottom: 2rem;
+  }
+  .text-headline {
+    font-size: 2rem;
+  }
+  .text-subhead {
+    font-size: 1rem;
+  }
+  .bento-card {
+    padding: 1.5rem;
+    border-radius: 20px;
+  }
+  .mobile-menu {
+    overflow-y: auto; /* Scrollable menu on short mobile screens */
+  }
+}
+
 /* Animations & Motion */
 @keyframes float {
   0%, 100% {

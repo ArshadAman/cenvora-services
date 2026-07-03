@@ -241,7 +241,7 @@ export default async function NicheLandingPage({ params }) {
             Tailored Core Features
           </h2>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '2rem' }}>
+          <div className="feature-grid-2">
             {data.features.map((f, idx) => (
               <div key={idx} className="bento-card" style={{ background: 'var(--bg-surface)' }}>
                 <div className="bento-icon-wrapper" style={{ marginBottom: '1.25rem' }}>
